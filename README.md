@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08101F,55:102B50,100:F2CC59&height=190&section=header&text=AKIRA%20KIM&fontSize=46&fontColor=F7F9FF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PROGRAMMING%20%26%20ROBOTICS%20INSTRUCTOR&descSize=14&descAlignY=61&animation=fadeIn" width="100%" alt="Akira Kim — Software Developer and Programming & Robotics Instructor" />
+  <img src="./assets/profile-banner.png" width="100%" alt="Akira Kim — Software Developer and Programming & Robotics Instructor" />
 
   <a href="https://akira-kim.github.io/akira-devlog/">
     <img src="https://img.shields.io/badge/Portfolio-Akira%20Devlog-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Akira Devlog portfolio" />
@@ -109,7 +109,7 @@ class Akira:
       <h3>🌐 Akira Devlog</h3>
       <p><strong>Personal Portfolio · Development Journal</strong></p>
       <a href="https://akira-kim.github.io/akira-devlog/">
-        <img src="./assets/devlog-preview.webp" width="100%" alt="Preview of Akira Devlog — navy blue, blue and yellow developer portfolio" />
+        <img src="./assets/devlog-preview.png" width="100%" alt="Preview of Akira Devlog — navy blue, blue and yellow developer portfolio" />
       </a>
       <p>Meu portfólio pessoal e diário de desenvolvimento bilíngue, criado para apresentar projetos, registrar experimentos e compartilhar aprendizados em software, ciência e tecnologia.</p>
       <p>
@@ -221,7 +221,7 @@ class Akira:
   </a>
 </div>
 
-<sub>Cards de estatísticas são imagens dinâmicas fornecidas por um serviço externo; podem levar alguns instantes para carregar ou ficar temporariamente indisponíveis.</sub>
+<sub>O banner e a prévia do Devlog são arquivos locais do repositório. Os cards de estatísticas dependem de serviços externos e podem ficar temporariamente indisponíveis.</sub>
 
 ---
 
@@ -264,8 +264,6 @@ class Akira:
   <a href="https://github.com/Akira-Kim?tab=repositories">Explore my projects</a>
 
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08101F,55:102B50,100:F2CC59&height=100&section=footer" width="100%" alt="" />
-
-  <sub>Designed & developed by Akira Kim · 2026</sub>
+<sub>Designed & developed by Akira Kim · 2026</sub>
 
 </div>
