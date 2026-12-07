@@ -1,296 +1,271 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1C,50:174A8B,100:F2C94C&height=230&section=header&text=AKIRA%20KIM&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPMENT%20%7C%20SCIENCE%20%7C%20TECHNOLOGY&descAlignY=60&descSize=15&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08101F,55:102B50,100:F2CC59&height=190&section=header&text=AKIRA%20KIM&fontSize=46&fontColor=F7F9FF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PROGRAMMING%20%26%20ROBOTICS%20INSTRUCTOR&descSize=14&descAlignY=61&animation=fadeIn" width="100%" alt="Akira Kim — Software Developer and Programming & Robotics Instructor" />
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=F2C94C&center=true&vCenter=true&width=750&lines=Software+Developer+%7C+Desenvolvedora+de+Software;Programming+%26+Robotics+Instructor;Professora+de+Programa%C3%A7%C3%A3o+%26+Rob%C3%B3tica;Artificial+Intelligence+%26+Scientific+Computing;Intelig%C3%AAncia+Artificial+%26+Ci%C3%AAncia;Game+Development+with+Luau+%7C+Roblox+Studio" alt="Bilingual typing animation" />
-</a>
+  <a href="https://akira-kim.github.io/akira-devlog/">
+    <img src="https://img.shields.io/badge/Portfolio-Akira%20Devlog-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Akira Devlog portfolio" />
+  </a>
+  <a href="https://github.com/Akira-Kim?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Projects-F2CC59?style=for-the-badge&logo=github&logoColor=08101F" alt="Explore projects" />
+  </a>
+  <a href="https://github.com/Akira-Kim">
+    <img src="https://img.shields.io/badge/GitHub-Akira--Kim-17243B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
 
-<br/>
+  <br />
+  <a href="#about-me--sobre-mim">About</a> ·
+  <a href="#featured-projects--projetos-em-destaque">Projects</a> ·
+  <a href="#technology-stack--tecnologias">Technologies</a> ·
+  <a href="#github-activity--atividade">Activity</a>
 
-<a href="https://github.com/Akira-Kim">
-<img src="https://img.shields.io/badge/GitHub-Akira--Kim-172554?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/akira-bruno/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&logo=linkedin" />
-</a>
-
-<br/>
-
-<sub>🇧🇷 Português &nbsp; | &nbsp; 🇺🇸 English</sub>
-
+  <br />
 </div>
 
 ---
 
-<h2 align="center">01 / ABOUT ME • SOBRE MIM</h2>
+## About Me | Sobre Mim
+
+<div align="center">
+
+  **Software Developer · Programming & Robotics Instructor**
+
+  *Software Engineering · Artificial Intelligence · Scientific Computing · Educational Technology*
+
+</div>
+
+<details open>
+  <summary><strong>🇧🇷 Português</strong></summary>
+
+Sou desenvolvedora de software e instrutora de Programação e Robótica, com formação técnica em Informática e experiência no desenvolvimento de projetos tecnológicos e educacionais.
+
+Meu interesse pelo desenvolvimento vai além da implementação de funcionalidades. Gosto de compreender problemas, estruturar soluções, explorar arquitetura de software e transformar ideias em aplicações funcionais.
+
+Minha trajetória reúne experiências com desenvolvimento de aplicações, inteligência artificial, computação científica, programação de jogos e educação tecnológica. Tenho particular interesse em arquitetura de software, sistemas inteligentes, modelagem matemática e ferramentas que resolvam problemas concretos.
+
+Acredito no aprendizado contínuo por meio da experimentação, da construção de projetos e da documentação do conhecimento adquirido.
+
+</details>
+
+<details>
+  <summary><strong>🇺🇸 English</strong></summary>
+
+I'm a software developer and programming & robotics instructor with a technical background in computing and experience developing technological and educational projects.
+
+My interest in software development goes beyond implementing features. I enjoy understanding problems, structuring solutions, exploring software architecture and turning ideas into functional applications.
+
+My experience brings together application development, artificial intelligence, scientific computing, game development and technology education. I'm particularly interested in software architecture, intelligent systems, mathematical modeling and tools that solve practical problems.
+
+I believe in continuous learning through experimentation, building projects and documenting the knowledge gained along the way.
+
+</details>
+
+<details>
+  <summary><strong>⌨️ At a glance — developer profile</strong></summary>
 
 ```python
 class Akira:
     name = "Akira Kim"
-    location = "Brazil 🇧🇷"
+    location = "Brazil"
 
     roles = [
         "Software Developer",
-        "Programming & Robotics Instructor"
-    ]
-
-    education = [
-        "Computer Technician — CEFET-MG",
-        "Chemistry — UEMG"
+        "Programming & Robotics Instructor",
     ]
 
     interests = [
         "Software Engineering",
         "Artificial Intelligence",
         "Scientific Computing",
-        "Game Development",
-        "Robotics & Education"
+        "Robotics & Technology Education",
     ]
 
-    def mission(self):
-        return "Turning ideas into technology."
+    approach = "Turning ideas into technology."
 ```
 
-### 🇺🇸 English
-
-I'm a software developer and programming & robotics instructor with a multidisciplinary background in technology and science.
-
-My interests lie at the intersection of **software development, artificial intelligence, mathematics, scientific applications and game development**.
-
-I enjoy exploring new technologies, developing personal projects and transforming complex ideas into practical solutions.
-
-### 🇧🇷 Português
-
-Sou desenvolvedora de software e professora de Programação e Robótica, com formação multidisciplinar nas áreas de tecnologia e ciências.
-
-Meus interesses estão na interseção entre **desenvolvimento de software, inteligência artificial, matemática, aplicações científicas e desenvolvimento de jogos**.
-
-Gosto de explorar novas tecnologias, desenvolver projetos próprios e transformar ideias complexas em soluções práticas.
+</details>
 
 ---
 
-<h2 align="center">02 / TECHNOLOGY STACK • TECNOLOGIAS</h2>
-
-<div align="center">
-
-**Programming Languages • Linguagens de Programação**
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,cs,html,css&theme=dark" />
-
-<br/><br/>
-
-<a href="https://www.lua.org/">
-<img src="https://img.shields.io/badge/Lua-173B70?style=for-the-badge&logo=lua&logoColor=white" />
-</a>
-<a href="https://luau.org/">
-<img src="https://img.shields.io/badge/Luau-2563EB?style=for-the-badge&logo=roblox&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Tools & Platforms • Ferramentas e Plataformas**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,sqlite,arduino&theme=dark" />
-
-<br/><br/>
-
-<a href="https://create.roblox.com/">
-<img src="https://img.shields.io/badge/Roblox_Studio-Development-000000?style=for-the-badge&logo=roblox&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Scientific Computing • Computação Científica**
-
-Mathematical Modeling • Computational Mathematics • Numerical Simulation
-
-Modelagem Matemática • Matemática Computacional • Simulação Numérica
-
-</div>
-
----
-
-<h2 align="center">03 / FEATURED PROJECTS • PROJETOS EM DESTAQUE</h2>
+## Featured Projects | Projetos em Destaque
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🧠 Sexta-feira</h3>
-
-**Personal AI Assistant | Assistente Pessoal com IA**
-
-🇺🇸 A Python-based personal assistant exploring conversational AI, memory and intelligent interactions.
-
-🇧🇷 Assistente pessoal desenvolvido em Python, explorando inteligência artificial conversacional, memória e interações inteligentes.
-
-<a href="https://github.com/Akira-Kim/Sexta-feira">Explore project • Ver projeto →</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>⚙️ ProjetoOmega</h3>
-
-**AI & Software Development | IA e Desenvolvimento**
-
-🇺🇸 A project involving Python, conversational systems and database-backed memory.
-
-🇧🇷 Projeto envolvendo Python, sistemas conversacionais e memória persistente com banco de dados.
-
-<a href="https://github.com/Akira-Kim/ProjetoOmega">Explore project • Ver projeto →</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🎮 Roblox Studio</h3>
-
-**Game Development & Educational Technology | Desenvolvimento de Jogos e Tecnologia Educacional**
-
-🇺🇸 A hands-on game development project built with Roblox Studio and Luau. Features an obstacle course (Obby), player checkpoints, interactive traps, conveyor platforms, individual coin collection, an in-game shop and customizable player attributes.
-
-🇧🇷 Projeto prático de desenvolvimento de jogos utilizando Roblox Studio e Luau. Inclui um percurso de obstáculos (Obby), checkpoints, armadilhas interativas, esteiras, coleta individual de moedas, loja virtual e configurações personalizáveis do personagem.
-
-**Technologies:** Roblox Studio • Luau • Game Mechanics • Scripting
-
-**Key Concepts:** Game Design • Event-Driven Programming • Player Systems • Educational Technology
-
-<a href="https://github.com/Akira-Kim/Ctrl-Play">Explore project • Explorar projeto →</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🤖 Ctrl-Play</h3>
-
-**Educational Technology | Tecnologia Educacional**
-
-🇺🇸 Programming and game development projects focused on technology education.
-
-🇧🇷 Projetos de programação e desenvolvimento de jogos voltados à educação tecnológica.
-
-<a href="https://github.com/Akira-Kim/Ctrl-Play">Explore project • Ver projeto →</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🌱 Smart Wood</h3>
-
-**Academic Project | Projeto Acadêmico**
-
-🇺🇸 A technical project developed during my computer technician studies.
-
-🇧🇷 Projeto técnico desenvolvido durante minha formação em Informática.
-
-<a href="https://github.com/Akira-Kim/Smart_Wood">Explore project • Ver projeto →</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🔬 Simulador de Bilhares Simpléticos</h3>
-
-**Scientific Computing & Mathematical Simulation | Computação Científica e Simulação Matemática**
-
-🇺🇸 An academic research and software development project focused on the computational simulation and visualization of **symplectic billiards**, exploring mathematical modeling and computational approaches to dynamical systems.
-
-🇧🇷 Projeto acadêmico de pesquisa e desenvolvimento de software voltado à simulação computacional e visualização de **bilhares simpléticos**, explorando modelagem matemática e abordagens computacionais para sistemas dinâmicos.
-
-**Research Areas:** Scientific Computing • Computational Mathematics • Mathematical Modeling
-
-**Part of:** ProjetoOmega
-
-<a href="https://github.com/Akira-Kim/ProjetoOmega/tree/main/SimuladorBilharesSimpleticos">Explore project • Explorar projeto →</a>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 Gerenciador de Turmas</h3>
+      <p><strong>Educational Software · Desktop Application</strong></p>
+      <p>Uma aplicação desktop para apoiar professores no planejamento de aulas, organização de turmas, acompanhamento de alunos e geração de relatórios. O projeto nasceu de necessidades reais da rotina de ensino.</p>
+      <p><strong>Core areas:</strong> lesson scheduling, calendars, student records, reports and local data management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Flet-5C2D91?style=flat-square" alt="Flet" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      </p>
+      <p>
+        <a href="https://github.com/Akira-Kim/ProjetoOmega/tree/main/GerenciadorDeTurmas">↗ Source code</a> ·
+        <a href="https://github.com/Akira-Kim/ProjetoOmega/blob/main/GerenciadorDeTurmas/README.md">Documentation</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Akira Devlog</h3>
+      <p><strong>Personal Portfolio · Development Journal</strong></p>
+      <a href="https://akira-kim.github.io/akira-devlog/">
+        <img src="./assets/devlog-preview.webp" width="100%" alt="Preview of Akira Devlog — navy blue, blue and yellow developer portfolio" />
+      </a>
+      <p>Meu portfólio pessoal e diário de desenvolvimento bilíngue, criado para apresentar projetos, registrar experimentos e compartilhar aprendizados em software, ciência e tecnologia.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+      </p>
+      <p>
+        <a href="https://akira-kim.github.io/akira-devlog/">↗ Visit website</a> ·
+        <a href="https://github.com/Akira-Kim/akira-devlog">Source code</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔬 Simulador de Bilhares Simpléticos</h3>
+      <p><strong>Scientific Computing · Mathematical Simulation</strong></p>
+      <p>Projeto de computação científica voltado à simulação e visualização de bilhares simpléticos, explorando modelagem matemática, colisões e sistemas dinâmicos.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
+        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+      </p>
+      <p><a href="https://github.com/Akira-Kim/ProjetoOmega/tree/main/SimuladorBilharesSimpleticos">↗ Explore project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Sexta-feira</h3>
+      <p><strong>Artificial Intelligence · Personal Assistant</strong></p>
+      <p>Um projeto pessoal de experimentação com assistentes de IA, memória, integração de ferramentas e sistemas inteligentes, explorando formas de construir uma assistente adaptável.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Artificial_Intelligence-17243B?style=flat-square&logo=openai&logoColor=white" alt="Artificial Intelligence" />
+      </p>
+      <p><a href="https://github.com/Akira-Kim/Sexta-feira">↗ Explore project</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Ctrl-Play</h3>
+      <p><strong>Educational Technology · Game Development</strong></p>
+      <p>Projetos e experiências de programação e desenvolvimento de jogos relacionados à educação tecnológica, incluindo atividades com Roblox Studio e Luau.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=lua&logoColor=white" alt="Luau" />
+        <img src="https://img.shields.io/badge/Roblox_Studio-000000?style=flat-square&logo=roblox&logoColor=white" alt="Roblox Studio" />
+      </p>
+      <p><a href="https://github.com/Akira-Kim/Ctrl-Play">↗ Explore project</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 More projects</h3>
+      <p>Outros experimentos e projetos acadêmicos fazem parte do meu percurso de desenvolvimento.</p>
+      <p><a href="https://github.com/Akira-Kim/Smart_Wood">↗ Smart Wood</a></p>
+      <p><a href="https://github.com/Akira-Kim?tab=repositories">Browse all repositories →</a></p>
+    </td>
+  </tr>
 </table>
 
+<details>
+  <summary><strong>🇺🇸 More about the featured projects</strong></summary>
+
+  - **Class Manager:** A desktop application for lesson planning, class organization, student tracking and reporting, designed around practical teaching workflows.
+  - **Akira Devlog:** A bilingual website that combines a personal portfolio with a development journal, article search, category filters and a responsive interface.
+  - **Symplectic Billiards Simulator:** A scientific computing project connecting mathematical modeling, computational simulation and visualization of dynamical systems.
+  - **Sexta-feira:** A personal AI assistant project exploring conversational systems, memory and tool integration.
+  - **Ctrl-Play:** Programming and game development projects created in the context of technology education.
+
+</details>
+
 ---
 
-<h2 align="center">04 / GITHUB ANALYTICS • ESTATÍSTICAS</h2>
+## Technology Stack | Tecnologias
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Akira-Kim&show_icons=true&hide_border=true&bg_color=080D1C&title_color=F2C94C&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" />
+  **Languages**
+  <br />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Lua%20%2F%20Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua and Luau" />
+  <br /><br />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akira-Kim&layout=compact&langs_count=10&hide_border=true&bg_color=080D1C&title_color=F2C94C&text_color=CBD5E1" />
+  **Web & Interface Development**
+  <br />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Flet-5C2D91?style=for-the-badge" alt="Flet" />
+  <img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
+  <br /><br />
 
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Akira-Kim&theme=transparent&hide_border=true&ring=F2C94C&fire=60A5FA&currStreakLabel=F2C94C&sideLabels=CBD5E1&dates=94A3B8" />
+  **Data, Scientific Computing & Tools**
+  <br />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
 ---
 
-<h2 align="center">05 / CONTRIBUTION ACTIVITY • ATIVIDADE</h2>
+## GitHub Analytics | Estatísticas
+
+<div align="center">
+  <a href="https://github.com/Akira-Kim">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akira-Kim&show_icons=true&rank_icon=github&hide_border=true&bg_color=0B1020&title_color=F2CC59&text_color=C9D4EA&icon_color=69A7FF" alt="Akira's GitHub statistics" />
+  </a>
+  <a href="https://github.com/Akira-Kim?tab=repositories">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akira-Kim&layout=compact&langs_count=6&hide_border=true&bg_color=0B1020&title_color=F2CC59&text_color=C9D4EA" alt="Most used programming languages" />
+  </a>
+</div>
+
+<sub>Cards de estatísticas são imagens dinâmicas fornecidas por um serviço externo; podem levar alguns instantes para carregar ou ficar temporariamente indisponíveis.</sub>
+
+---
+
+## GitHub Activity | Atividade
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akira-Kim&bg_color=080D1C&color=F2C94C&line=3B82F6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity%20%7C%20Atividade%20de%20Contribui%C3%A7%C3%A3o" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akira-Kim/Akira-Kim/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akira-Kim/Akira-Kim/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake | Cobrinha de contribuições" src="https://raw.githubusercontent.com/Akira-Kim/Akira-Kim/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+  <img src="https://raw.githubusercontent.com/Akira-Kim/Akira-Kim/output/github-contribution-grid-snake.svg" alt="Animated snake following the GitHub contribution graph" width="100%" />
 
 </div>
 
 ---
 
-<h2 align="center">06 / AREAS OF INTEREST • ÁREAS DE INTERESSE</h2>
+## Areas of Interest | Áreas de Interesse
 
-| Area • Área | English | Português |
-|:---|:---|:---|
-| 🧠 AI | Artificial Intelligence | Inteligência Artificial |
-| 🔬 Science | Scientific Computing | Computação Científica |
-| 🤖 Robotics | Automation & Education | Automação e Educação |
-| 🎮 Development | Game Development & Applications | Desenvolvimento de Jogos e Aplicações |
-| 📚 Research | Interdisciplinary Research | Pesquisa Interdisciplinar |
+| Area | Focus |
+|:--|:--|
+| 🧩 **Software Engineering** | Software architecture, system design and application development |
+| 🧠 **Artificial Intelligence** | Personal assistants, intelligent agents, memory systems and automation |
+| 🔬 **Scientific Computing** | Mathematical modeling, computational simulation and dynamical systems |
+| 🎮 **Game Development** | Game mechanics, interactive systems and programming |
+| 🤖 **Educational Technology** | Programming education, robotics and learning-oriented software |
 
 ---
 
-<h2 align="center">07 / EDUCATION • FORMAÇÃO</h2>
+## Education | Formação
 
-**🇺🇸 English**
-
-- Computer Technician — CEFET-MG.
-- Chemistry Teaching Degree — UEMG *(in progress)*.
-- Previous academic experience in Computer Science — UFSJ.
-
-**🇧🇷 Português**
-
-- Técnica em Informática — CEFET-MG.
-- Licenciatura em Química — UEMG *(em andamento)*.
-- Experiência acadêmica anterior em Ciência da Computação — UFSJ.
+- **Computer Technician** — CEFET-MG.
+- **Previous academic experience in Computer Science** — UFSJ.
 
 ---
 
 <div align="center">
 
-<h2>LET'S BUILD SOMETHING MEANINGFUL.</h2>
-<h3>VAMOS CONSTRUIR ALGO SIGNIFICATIVO.</h3>
+  **LET'S BUILD SOMETHING MEANINGFUL.**
 
-🇺🇸 Technology is not just about writing code. It's about creating possibilities.
+  *Technology is not just about writing code. It's about understanding problems, exploring possibilities and building solutions.*
 
-🇧🇷 Tecnologia não é apenas escrever código. É criar possibilidades.
+  <a href="https://akira-kim.github.io/akira-devlog/">Visit my Devlog</a> ·
+  <a href="https://github.com/Akira-Kim?tab=repositories">Explore my projects</a>
 
-<br/>
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08101F,55:102B50,100:F2CC59&height=100&section=footer" width="100%" alt="" />
 
-<a href="https://github.com/Akira-Kim">
-<img src="https://komarev.com/ghpvc/?username=Akira-Kim&style=for-the-badge&color=F2C94C&label=PROFILE+VIEWS" />
-</a>
-
-<br/><br/>
-
-<sub>Designed & developed by Akira Kim • Desenvolvido por Akira Kim · 2026</sub>
+  <sub>Designed & developed by Akira Kim · 2026</sub>
 
 </div>
