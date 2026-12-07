@@ -16,27 +16,59 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: github-analytics-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update-analytics:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
-      - name: Generate SVG analytics
+      - name: Generate SVG analytics and metrics
         env:
-          # Uses an optional personal token if configured; otherwise use the
-          # automatically provided workflow token (github.token).
-          # GITHUB_TOKEN is not exposed as secrets.GITHUB_TOKEN by default.
+          # ANALYTICS_TOKEN is optional. Without it, the workflow uses its
+          # repository-scoped token and can read public profile information.
           GITHUB_TOKEN: ${{ secrets.ANALYTICS_TOKEN || github.token }}
           GITHUB_USERNAME: Akira-Kim
         run: python3 scripts/generate_analytics.py
+
+      - name: Validate generated files
+        run: |
+          python3 - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          folder = Path("assets/analytics")
+          required = ["overview.svg", "languages.svg", "recent-activity.svg"]
+          for filename in required:
+              path = folder / filename
+              if not path.exists() or path.stat().st_size < 250:
+                  raise SystemExit(f"Missing or unexpectedly small SVG: {path}")
+              ET.parse(path)
+              if "Waiting for first workflow run" in path.read_text(encoding="utf-8"):
+                  raise SystemExit(f"Placeholder SVG was not replaced: {path}")
+              print(f"Validated {path}")
+
+          metrics = json.loads((folder / "metrics.json").read_text(encoding="utf-8"))
+          expected = ["total_contributions", "stars", "forks", "recent_15_day_total", "languages"]
+          missing = [key for key in expected if key not in metrics]
+          if missing:
+              raise SystemExit(f"Metrics JSON is missing fields: {missing}")
+          print("Metrics JSON validated")
+          PY
 
       - name: Commit updated analytics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/analytics/overview.svg assets/analytics/languages.svg assets/analytics/recent-activity.svg
+          git add assets/analytics/overview.svg assets/analytics/languages.svg assets/analytics/recent-activity.svg assets/analytics/metrics.json
           if git diff --cached --quiet; then
             echo "Analytics are already up to date."
           else

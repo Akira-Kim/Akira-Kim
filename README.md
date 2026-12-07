@@ -213,11 +213,12 @@ class Akira:
 ## GitHub Analytics | Estatísticas
 
 <div align="center">
-  <img width="49%" src="./assets/analytics/overview.svg" alt="GitHub lifetime contributions, stars and forks" />
+  <img width="100%" src="./assets/analytics/overview.svg" alt="GitHub lifetime contributions, stars and forks" />
+  <br /><br />
   <img width="49%" src="./assets/analytics/languages.svg" alt="Akira's two most-used programming languages" />
 </div>
 
-<sub>Generated from GitHub data and hosted in this repository. Updated daily by GitHub Actions.</sub>
+<sub>Generated with GitHub's GraphQL API and stored in this repository. Updated daily by GitHub Actions.</sub>
 
 ## GitHub Activity | Atividade
 
@@ -231,7 +232,7 @@ class Akira:
   </picture>
 </div>
 
-<sub>Total contributions are summed by calendar year since the account was created. Stars, forks and languages are calculated from public repositories owned by Akira-Kim. Recent activity covers the last 15 calendar days.</sub>
+<sub>Total contributions are summed year by year since the account was created. Stars, forks and language statistics are calculated from public, non-fork repositories owned by Akira-Kim. Recent activity covers the latest 15 calendar days. Private/internal contributions are included only when the workflow token has the required <code>read:user</code> access.</sub>
 ---
 
 ## Areas of Interest | Áreas de Interesse
