@@ -93,6 +93,9 @@ class Akira:
     <td width="50%" valign="top">
       <h3>📚 Gerenciador de Turmas</h3>
       <p><strong>Educational Software · Desktop Application</strong></p>
+      <a href="https://github.com/Akira-Kim/ProjetoOmega/tree/main/GerenciadorDeTurmas">
+        <img src="./assets/projects/class-manager.jpg" width="100%" alt="Gerenciador de Turmas — weekly lesson calendar with colored class cards and schedule information" />
+      </a>
       <p>Uma aplicação desktop para apoiar professores no planejamento de aulas, organização de turmas, acompanhamento de alunos e geração de relatórios. O projeto nasceu de necessidades reais da rotina de ensino.</p>
       <p><strong>Core areas:</strong> lesson scheduling, calendars, student records, reports and local data management.</p>
       <p>
@@ -128,6 +131,9 @@ class Akira:
     <td width="50%" valign="top">
       <h3>🔬 Simulador de Bilhares Simpléticos</h3>
       <p><strong>Scientific Computing · Mathematical Simulation</strong></p>
+      <a href="https://github.com/Akira-Kim/ProjetoOmega/tree/main/SimuladorBilharesSimpleticos">
+        <img src="./assets/projects/symplectic-billiards-simulator.jpg" width="100%" alt="Symplectic Billiards Simulator — trajectory visualization, phase space and collision heat map" />
+      </a>
       <p>Projeto de computação científica voltado à simulação e visualização de bilhares simpléticos, explorando modelagem matemática, colisões e sistemas dinâmicos.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -151,6 +157,9 @@ class Akira:
     <td width="50%" valign="top">
       <h3>🤖 Ctrl-Play</h3>
       <p><strong>Educational Technology · Game Development</strong></p>
+      <a href="https://github.com/Akira-Kim/Ctrl-Play">
+        <img src="./assets/projects/roblox-studio-ctrl-play.jpg" width="100%" alt="Roblox Studio project from Ctrl-Play — game environment, platforms and server scripts" />
+      </a>
       <p>Projetos e experiências de programação e desenvolvimento de jogos relacionados à educação tecnológica, incluindo atividades com Roblox Studio e Luau.</p>
       <p>
         <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=lua&logoColor=white" alt="Luau" />

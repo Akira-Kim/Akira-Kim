@@ -8,8 +8,9 @@ This package contains the updated profile README, local images, a Python SVG gen
 2. Open the extracted folder. It contains `README.md`, `assets/`, `scripts/` and `.github/` directly at its root.
 3. Copy **all contents** into the root of your `Akira-Kim` profile repository, merging folders when prompted.
 4. Replace the existing `README.md` and `scripts/generate_analytics.py` and `.github/workflows/update-analytics.yml` with these versions.
-5. Keep your existing `.github/workflows/snake.yml` (or whatever your current snake workflow is named). This package does not replace or delete it.
-6. Commit and push everything to the `main` branch.
+5. The three project screenshots are already included in `assets/projects/` and linked from the matching README cards: Gerenciador de Turmas, Simulador de Bilhares Simpléticos and Ctrl-Play (Roblox Studio).
+6. Keep your existing `.github/workflows/snake.yml` (or whatever your current snake workflow is named). This package does not replace or delete it.
+7. Commit and push everything to the `main` branch.
 
 Expected repository layout:
 
@@ -20,6 +21,10 @@ Akira-Kim/
 ├── assets/
 │   ├── profile-banner.png
 │   ├── devlog-preview.png
+│   ├── projects/
+│   │   ├── class-manager.jpg
+│   │   ├── symplectic-billiards-simulator.jpg
+│   │   └── roblox-studio-ctrl-play.jpg
 │   └── analytics/
 │       ├── README.md
 │       ├── overview.svg
