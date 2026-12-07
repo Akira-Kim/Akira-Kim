@@ -47,6 +47,11 @@ You can also run the workflow manually using **Actions → Update GitHub Analyti
 - **Most used languages:** top two by language byte size across those repositories.
 - **Recent contributions:** daily contribution counts for the last 15 calendar days, including today.
 
-The workflow uses GitHub Actions and the GitHub GraphQL API. No third-party statistics-card rendering service is used. The generated SVGs are stored in this repository.
+The workflow uses GitHub Actions and the GitHub GraphQL API. It uses the built-in `github.token` automatically, so you do not need to create a token secret for the public-profile metrics. An optional `ANALYTICS_TOKEN` repository secret can be supplied for additional access, but never put a token directly in a file. No third-party statistics-card rendering service is used. The generated SVGs are stored in this repository.
 
 By default, the workflow uses the automatically generated `GITHUB_TOKEN`. Private/internal contribution counts are not included unless GitHub profile visibility settings and an appropriately scoped user token are configured. Never put a token directly in a file.
+
+## 5. Troubleshooting
+
+If the workflow fails in `Generate SVG analytics`, open that step and inspect the `ERROR:` line. The language query must use the GraphQL `LanguageOrder` input object (`{ field: SIZE, direction: DESC }`), not the bare `SIZE` enum. This package already includes that corrected query.
+

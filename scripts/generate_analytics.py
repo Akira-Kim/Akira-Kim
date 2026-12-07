@@ -82,7 +82,7 @@ query ProfileRepositories($login: String!, $after: String) {
       nodes {
         stargazerCount
         forkCount
-        languages(first: 20, orderBy: SIZE) {
+        languages(first: 20, orderBy: { field: SIZE, direction: DESC }) {
           edges {
             size
             node { name }

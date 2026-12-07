@@ -25,9 +25,10 @@ jobs:
 
       - name: Generate SVG analytics
         env:
-          # Uses a user token only if the optional ANALYTICS_TOKEN secret exists.
-          # Otherwise, the repository's automatically provided GITHUB_TOKEN is used.
-          GITHUB_TOKEN: ${{ secrets.ANALYTICS_TOKEN || secrets.GITHUB_TOKEN }}
+          # Uses an optional personal token if configured; otherwise use the
+          # automatically provided workflow token (github.token).
+          # GITHUB_TOKEN is not exposed as secrets.GITHUB_TOKEN by default.
+          GITHUB_TOKEN: ${{ secrets.ANALYTICS_TOKEN || github.token }}
           GITHUB_USERNAME: Akira-Kim
         run: python3 scripts/generate_analytics.py
 
