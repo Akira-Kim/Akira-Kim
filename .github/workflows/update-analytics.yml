@@ -1,0 +1,44 @@
+name: Update GitHub Analytics
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily at 07:17 UTC (04:17 in Brazil / America-Sao_Paulo).
+    - cron: "17 7 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "scripts/generate_analytics.py"
+      - ".github/workflows/update-analytics.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate SVG analytics
+        env:
+          # Uses a user token only if the optional ANALYTICS_TOKEN secret exists.
+          # Otherwise, the repository's automatically provided GITHUB_TOKEN is used.
+          GITHUB_TOKEN: ${{ secrets.ANALYTICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Akira-Kim
+        run: python3 scripts/generate_analytics.py
+
+      - name: Commit updated analytics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/analytics/overview.svg assets/analytics/languages.svg assets/analytics/recent-activity.svg
+          if git diff --cached --quiet; then
+            echo "Analytics are already up to date."
+          else
+            git commit -m "chore: update GitHub analytics"
+            git push
+          fi
